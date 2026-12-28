@@ -1,0 +1,14 @@
+{
+  "appId": "kz.redprice.seller",
+  "appName": "Redprice Seller",
+  "webDir": "www",
+  "server": {
+    "url": "https://red-price.kz/seller",
+    "cleartext": false
+  },
+  "ios": {
+    "contentInset": "always",
+    "backgroundColor": "#ffffff",
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}
